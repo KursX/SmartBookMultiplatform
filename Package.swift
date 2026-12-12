@@ -12,7 +12,7 @@ let package = Package(
    targets: [
       .binaryTarget(
          name: "SmartBookMultiplatform",
-         url: "https://github.com/KursX/SmartBookMultiplatform/releases/download/v12.3/Multiplatform.xcframework.zip",
-         checksum: "e1516a7514b834f9832b7b8b7d03cce6c7d59bebb62b1045a4f491c4b80e95f7")
+         url: "https://github.com/KursX/SmartBookMultiplatform/releases/download/v12.4/Multiplatform.xcframework.zip",
+         checksum: "5cbfc4cfb5b4abcbe1058c61ad3a1d29c4321503d0b9f2f14929c78719836761")
    ]
 )
